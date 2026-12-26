@@ -11,7 +11,9 @@ st.set_page_config(
 )
 
 st.title("Predicción de recompra de clientes")
-st.write("Proyecto ACA 1 - Machine Learning y redes neuronales")
+st.write("Proyecto ACA 1 - Machine Learning y redes neuronales 
+Angy Marcela Molina Duarte· Sergio Andres Gomez Moreno · Luis Torres Amaya-Edna Brigithe Bermudez Bobadilla · Juan Sebastian Guerra Guerra
+")
 st.caption("Dataset: Brazilian E-Commerce Public Dataset by Olist")
 
 @st.cache_resource
