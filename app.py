@@ -227,9 +227,9 @@ elif pagina == "Comparación":
             "Random Forest",
             "Red neuronal"
         ],
-        "ROC-AUC": [0.5407, 0.5283, 0.5633, 0.5307],
-        "Average Precision": [0.0215, 0.0200, 0.0217, 0.0199],
-        "Recall": [0.5591, 0.6890, 0.4134, 0.4567]
+        "ROC-AUC": [0.5660, 0.5422, 0.5659, 0.5536],
+        "Average Precision": [0.0229, 0.0206, 0.0249, 0.0233],
+        "Recall": [0.5827, 0.3780, 0.2559, 0.3661]
     })
 
     st.dataframe(comparacion, hide_index=True)
